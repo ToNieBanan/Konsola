@@ -1,10 +1,10 @@
 # 🖥️ Konsola
 
-**Konsola** to mod do Minecrafta (Fabric **1.21.4**), który dodaje wygodną konsolę poleceń otwieraną klawiszem **F5**. Dzięki niej szybko wydasz polecenia pomagające w rozgrywce — bez przekopywania się przez menu i bez żmudnego, ręcznego zdobywania surowców.
+**Konsola** to mod do Minecrafta (Fabric **1.21.4**), który dodaje wygodną konsolę poleceń otwieraną klawiszem **F9**. Dzięki niej szybko wydasz polecenia pomagające w rozgrywce — bez przekopywania się przez menu i bez żmudnego, ręcznego zdobywania surowców.
 
 ## ✨ Funkcje
 
-- 🖥️ **Konsola pod F5** — naciśnij **F5** w grze, aby otworzyć konsolę i wpisać polecenie.
+- 🖥️ **Konsola pod F9** — naciśnij **F9** w grze, aby otworzyć konsolę i wpisać polecenie.
 - 🪓 **Zdobywanie drewna** — polecenie `/zdobądź drewno` pomaga szybko zaopatrzyć się w drewno.
 - ⛏️ **Skopywanie obsydianu** — polecenie `/skop obsydian` ułatwia pozyskanie obsydianu.
 - 🧱 **Bloczki** — wsparcie przy pracy z bloczkami w grze.
@@ -16,7 +16,7 @@
 | `/zdobądź drewno` | Zdobądź drewno |
 | `/skop obsydian` | Skop obsydian |
 
-> 💡 Konsolę otwierasz klawiszem **F5** — wpisz polecenie i zatwierdź je Enterem.
+> 💡 Konsolę otwierasz klawiszem **F9** — wpisz polecenie i zatwierdź je Enterem.
 
 ## 📥 Instalacja (Fabric 1.21.4)
 
@@ -24,7 +24,7 @@
 2. Pobierz plik `konsola-1.21.4.jar` z najnowszego wydania: **[Releases v2.0](https://github.com/ToNieBanan/Konsola/releases/tag/v2.0)**.
 3. Wrzuć pobrany plik `.jar` do folderu `mods` w katalogu gry (`.minecraft/mods`).
 4. Uruchom Minecrafta **1.21.4** z profilem **Fabric**.
-5. W grze naciśnij **F5**, aby otworzyć konsolę. 🎮
+5. W grze naciśnij **F9**, aby otworzyć konsolę. 🎮
 
 ## 🔗 Linki
 
